@@ -104,15 +104,15 @@ if ($stmt->execute()) {
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->SMTPAuth = true;
 
-        $mail->Username = '21bsit10_nf@student.sbbusba.edu.pk';  
-         $mail->Password = 'hcjgqkagdsphfxlx';
+        $mail->Username ='abc@gmail.com';  
+         $mail->Password = '12345';
         // user
-        $mail->setFrom('21bsit10_nf@student.sbbusba.edu.pk', 'Admin');
+        $mail->setFrom('abc@gmail.com', 'Admin');
         $mail->addAddress($email, $first_name . ' ' . $last_name); // user email address
 	    //   $mail->addCc("ak@gmail.com","AK");
 	    //  $mail->addCc("sk@gmail.com","SK");
 
-	    // $mail->addBcc("nonobhai123@gmail.com","Arslan");
+	    // $mail->addBcc("abc@gmail.com","abc");
         // Content
         $mail->Subject = 'Registration Confirmation Mail';
         $mail->isHTML(true);
@@ -146,3 +146,4 @@ if ($stmt->execute()) {
 $stmt->close();
 $connection->close();
 ?>
+
